@@ -66,7 +66,3 @@ Optional:
 flutter test
 flutter analyze
 ```
-
-## Screenshots
-
-Add screenshots here (e.g. list view, drag in progress, empty state, delete dialog).
